@@ -58,6 +58,13 @@ Key resolution: `--api-key` flag > `DOLLARDEPLOY_API_KEY` env > `~/.dollardeploy
 | Add SSH key           | `ddc ssh add ~/.ssh/id_rsa --name my-key`             |
 | Attach SSH key        | `ddc host update <host-id> --sshKeyId <key-id>`       |
 | Show user and roles   | `ddc user` (alias `ddc auth status`)                  |
+| App health            | `ddc app health <app-id> [--fresh]`                   |
+| App builds            | `ddc app builds <app-id>`                             |
+| Set / remove env vars | `ddc app env set <app-id> K=V` / `unset <app-id> K`   |
+| Dependency scan       | `ddc app scan <app-id>` / `scan get` / `scan report`  |
+| Patch repo files      | `ddc app patch <app-id> <file>... --reason "..."`     |
+| Pull request          | `ddc app pr <app-id>`                                 |
+| Backups               | `ddc app backup <app-id> --wait`, `ddc backup list`   |
 
 ## Deploy Workflow
 
