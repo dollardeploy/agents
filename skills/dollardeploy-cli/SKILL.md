@@ -36,7 +36,7 @@ ddc auth --base-url http://localhost:3000
 
 Key resolution: `--api-key` flag > `DOLLARDEPLOY_API_KEY` env > `~/.dollardeploy/auth` file.
 
-`ddc auth` without flags waits up to 5 minutes for the user to approve in the browser; as an agent, ask the user to run it, or use `--api-key`. If the saved token is revoked, a command run in a terminal signs in with the browser again. With `--api-key`, `DOLLARDEPLOY_API_KEY` or no TTY it fails with ``Token is unknown or revoked. Run `ddc auth` to sign in again.``
+`ddc auth` without flags waits up to 5 minutes for the user to approve in the browser; as an agent, ask the user to run it, or use `--api-key`. If the saved token is revoked, a command run in a terminal signs in with the browser again. Signing in again revokes the token of the previous browser sign-in (never a pasted key). With `--api-key`, `DOLLARDEPLOY_API_KEY` or no TTY it fails with ``Token is unknown or revoked. Run `ddc auth` to sign in again.``
 
 ## Quick Reference
 
