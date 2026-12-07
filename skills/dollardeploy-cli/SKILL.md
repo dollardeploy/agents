@@ -64,6 +64,7 @@ Key resolution: `--api-key` flag > `DOLLARDEPLOY_API_KEY` env > `~/.dollardeploy
 | Dependency scan       | `ddc app scan <app-id>` / `scan get` / `scan report`  |
 | Patch repo files      | `ddc app patch <app-id> <file>... --reason "..."`     |
 | List patches          | `ddc app patch list <app-id>`                         |
+| Remove patch          | `ddc app patch remove <app-id> <patch-id> [--yes]`    |
 | Pull request          | `ddc app pr <app-id>`                                 |
 | Backups               | `ddc app backup <app-id> --wait`, `ddc backup list`   |
 
