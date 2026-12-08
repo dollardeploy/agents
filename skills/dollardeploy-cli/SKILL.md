@@ -40,33 +40,35 @@ Key resolution: `--api-key` flag > `DOLLARDEPLOY_API_KEY` env > `~/.dollardeploy
 
 ## Quick Reference
 
-| Task                  | Command                                               |
-| --------------------- | ----------------------------------------------------- |
-| List hosts            | `ddc host list [--json]`                              |
-| Create host           | `ddc host create --name my-server --provider hetzner` |
-| Update host           | `ddc host update <host-id> --name x --env K=V`        |
-| Prepare host          | `ddc host prepare <host-id>`                          |
-| Destroy host          | `ddc host destroy <host-id> [--yes]`                  |
-| Remove host (keep VM) | `ddc host remove <host-id> [--yes]`                   |
-| Deploy from GitHub    | `ddc deploy --url <github-url> --hostId <host-id>`    |
-| Deploy + new host     | `ddc deploy --url <github-url> --create-host`         |
-| Deploy template       | `ddc deploy --template <id> --hostId <host-id>`       |
-| Redeploy app          | `ddc deploy --appId <app-id>`                         |
-| Build app             | `ddc build <app-id> [--deploy]`                       |
-| List apps             | `ddc app list [--json]`                               |
-| List templates        | `ddc template list [search]`                          |
-| Add SSH key           | `ddc ssh add ~/.ssh/id_rsa --name my-key`             |
-| Attach SSH key        | `ddc host update <host-id> --sshKeyId <key-id>`       |
-| Show user and roles   | `ddc user` (alias `ddc auth status`)                  |
-| App health            | `ddc app health <app-id> [--fresh]`                   |
-| App builds            | `ddc app builds <app-id>`                             |
-| Set / remove env vars | `ddc app env set <app-id> K=V` / `unset <app-id> K`   |
-| Dependency scan       | `ddc app scan <app-id>` / `scan get` / `scan report`  |
-| Patch repo files      | `ddc app patch <app-id> <file>... --reason "..."`     |
-| List patches          | `ddc app patch list <app-id>`                         |
-| Remove patch          | `ddc app patch remove <app-id> <patch-id> [--yes]`    |
-| Pull request          | `ddc app pr <app-id>`                                 |
-| Backups               | `ddc app backup <app-id> --wait`, `ddc backup list`   |
+| Task                  | Command                                                   |
+| --------------------- | --------------------------------------------------------- |
+| List hosts            | `ddc host list [--json]`                                  |
+| Create host           | `ddc host create --name my-server --provider hetzner`     |
+| Update host           | `ddc host update <host-id> --name x --env K=V`            |
+| Prepare host          | `ddc host prepare <host-id>`                              |
+| Destroy host          | `ddc host destroy <host-id> [--yes]`                      |
+| Remove host (keep VM) | `ddc host remove <host-id> [--yes]`                       |
+| Deploy from GitHub    | `ddc deploy --url <github-url> --hostId <host-id>`        |
+| Deploy + new host     | `ddc deploy --url <github-url> --create-host`             |
+| Deploy template       | `ddc deploy --template <id> --hostId <host-id>`           |
+| Redeploy app          | `ddc deploy --appId <app-id>`                             |
+| Build app             | `ddc build <app-id> [--deploy]`                           |
+| List apps             | `ddc app list [--json]`                                   |
+| List templates        | `ddc template list [search]`                              |
+| Add SSH key           | `ddc ssh add ~/.ssh/id_rsa --name my-key`                 |
+| Attach SSH key        | `ddc host update <host-id> --sshKeyId <key-id>`           |
+| Show user and roles   | `ddc user` (alias `ddc auth status`)                      |
+| App health            | `ddc app health <app-id> [--fresh]`                       |
+| App builds            | `ddc app builds <app-id>`                                 |
+| Set / remove env vars | `ddc app env set <app-id> K=V` / `unset <app-id> K`       |
+| Dependency scan       | `ddc app scan <app-id>` / `scan get` / `scan report`      |
+| Patch repo files      | `ddc app patch <app-id> <file>... --reason "..."`         |
+| List patches          | `ddc app patch list <app-id>`                             |
+| Remove patch          | `ddc app patch remove <app-id> <patch-id> [--yes]`        |
+| Fix vulnerable deps   | `ddc agent run <app-id> --follow`                         |
+| Agent runs            | `ddc agent list` / `get` / `approve` / `reject` / `abort` |
+| Pull request          | `ddc app pr <app-id>`                                     |
+| Backups               | `ddc app backup <app-id> --wait`, `ddc backup list`       |
 
 ## Deploy Workflow
 
