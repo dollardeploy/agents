@@ -66,7 +66,6 @@ Key resolution: `--api-key` flag > `DOLLARDEPLOY_API_KEY` env > `~/.dollardeploy
 | List patches          | `ddc app patch list <app-id>`                             |
 | Remove patch          | `ddc app patch remove <app-id> <patch-id> [--yes]`        |
 | Fix vulnerable deps   | `ddc agent run <app-id> --follow`                         |
-| Fix a failed deploy   | `ddc agent run <app-id> --type build-fix --follow`        |
 | Agent runs            | `ddc agent list` / `get` / `approve` / `reject` / `abort` |
 | Pull request          | `ddc app pr <app-id>`                                     |
 | Backups               | `ddc app backup <app-id> --wait`, `ddc backup list`       |
